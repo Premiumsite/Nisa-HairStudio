@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nisa Bayan Kuaför | Eyüpsultan Premium Bayan Kuaförü</title>
+  <meta name="description" content="Nisa Bayan Kuaför Eyüpsultan Düğmeciler'de saç kesim, fön, boya, ombre, gelin saçı, bakım ve profesyonel kuaför hizmetleri sunar. WhatsApp ile hızlı randevu alın." />
+  <meta name="keywords" content="Nisa Bayan Kuaför, Eyüp bayan kuaför, Eyüpsultan kuaför, saç boya, ombre, fön, gelin saçı, Düğmeciler kuaför" />
+  <meta name="theme-color" content="#12070c" />
+  <meta property="og:title" content="Nisa Bayan Kuaför | Premium Bayan Kuaförü" />
+  <meta property="og:description" content="Eyüpsultan Düğmeciler'de profesyonel saç tasarımı, bakım ve güzellik deneyimi." />
+  <meta property="og:type" content="website" />
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"HairSalon",
+    "name":"Nisa Bayan Kuaför",
+    "telephone":"+905317047975",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Damla Sitesi, Düğmeciler Cd. D:21/7B",
+      "addressLocality":"Eyüpsultan",
+      "addressRegion":"İstanbul",
+      "postalCode":"34055",
+      "addressCountry":"TR"
+    },
+    "aggregateRating":{
+      "@type":"AggregateRating",
+      "ratingValue":"4.7",
+      "reviewCount":"148"
+    },
+    "sameAs":["https://www.instagram.com/nisa_bayan_kuafor/"]
+  }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Italiana&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+    :root{
+      --bg:#10070b;
+      --bg2:#1b0b12;
+      --cream:#fff5ec;
+      --muted:rgba(255,245,236,.72);
+      --soft:rgba(255,245,236,.12);
+      --line:rgba(255,245,236,.18);
+      --rose:#ff4fa3;
+      --rose2:#ff98c9;
+      --gold:#e8c27c;
+      --wine:#7b123e;
+      --glass:rgba(255,255,255,.075);
+      --shadow:0 28px 90px rgba(0,0,0,.48);
+      --radius:28px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter,system-ui,sans-serif;
+      color:var(--cream);
+      background:
+        radial-gradient(circle at 20% 10%, rgba(255,79,163,.20), transparent 32%),
+        radial-gradient(circle at 82% 22%, rgba(232,194,124,.16), transparent 31%),
+        radial-gradient(circle at 50% 85%, rgba(123,18,62,.38), transparent 42%),
+        linear-gradient(135deg,#0d0508,#180810 46%,#090305);
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed; inset:0; pointer-events:none; z-index:-3;
+      background-image:
+        linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+      background-size:76px 76px;
+      mask-image:radial-gradient(circle at center, black 0 58%, transparent 92%);
+    }
+
+    .ambient{
+      position:fixed; inset:-20%; pointer-events:none; z-index:-2; filter:blur(28px);
+      background:
+        radial-gradient(circle at 15% 30%, rgba(255,79,163,.28), transparent 28%),
+        radial-gradient(circle at 75% 20%, rgba(232,194,124,.20), transparent 26%),
+        radial-gradient(circle at 65% 78%, rgba(255,152,201,.16), transparent 30%);
+      animation:ambientMove 13s ease-in-out infinite alternate;
+    }
+    @keyframes ambientMove{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.08)}}
+
+    .sparkles{position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden}
+    .sparkles span{
+      position:absolute; width:3px; height:3px; border-radius:50%; background:rgba(255,245,236,.85);
+      box-shadow:0 0 18px rgba(255,79,163,.9); animation:starFloat linear infinite;
+      opacity:.65;
+    }
+    @keyframes starFloat{0%{transform:translateY(105vh) scale(.4);opacity:0}12%{opacity:.7}100%{transform:translateY(-10vh) scale(1.15);opacity:0}}
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1180px,calc(100% - 36px));margin:auto}
+
+    .nav{
+      position:fixed; top:18px; left:50%; transform:translateX(-50%); z-index:50;
+      width:min(1180px,calc(100% - 28px));
+      border:1px solid rgba(255,245,236,.14); border-radius:999px;
+      background:rgba(15,5,9,.56); backdrop-filter:blur(24px);
+      box-shadow:0 18px 60px rgba(0,0,0,.34);
+      transition:.45s ease;
+    }
+    .nav.hide{transform:translate(-50%,-110px)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 14px 12px 22px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px;white-space:nowrap}
+    .brand-mark{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--gold));display:grid;place-items:center;color:#13070b;box-shadow:0 0 26px rgba(255,79,163,.45);font-family:Playfair Display,serif;font-size:21px}
+    .links{display:flex;align-items:center;gap:24px;color:rgba(255,245,236,.76);font-size:13px;font-weight:600}
+    .links a{position:relative;transition:.3s}
+    .links a::after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:1px;background:linear-gradient(90deg,var(--rose),var(--gold));transition:.3s}
+    .links a:hover{color:#fff}.links a:hover::after{width:100%}
+    .nav-cta{padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,var(--rose),#ff7eb9);color:#fff;font-weight:800;font-size:13px;box-shadow:0 0 32px rgba(255,79,163,.35);transition:.3s}
+    .nav-cta:hover{transform:translateY(-2px);box-shadow:0 0 45px rgba(255,79,163,.55)}
+
+    .hero{min-height:100vh;position:relative;display:grid;align-items:center;padding:150px 0 86px;overflow:hidden}
+    .hero::before{
+      content:"";position:absolute;inset:110px 4% 5%;border-radius:46px;
+      background:
+        linear-gradient(110deg,rgba(255,255,255,.05),transparent 38%),
+        radial-gradient(circle at 75% 28%,rgba(255,79,163,.22),transparent 30%),
+        radial-gradient(circle at 22% 76%,rgba(232,194,124,.16),transparent 28%);
+      border:1px solid rgba(255,245,236,.12);box-shadow:inset 0 0 120px rgba(255,255,255,.04),var(--shadow);
+      z-index:-1;
+    }
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:46px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 14px;border:1px solid rgba(255,245,236,.16);border-radius:999px;background:rgba(255,255,255,.06);color:var(--rose2);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px;box-shadow:0 0 34px rgba(255,79,163,.16)}
+    .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 18px var(--rose)}
+    h1{font-family:Italiana,Playfair Display,serif;font-size:clamp(58px,8.2vw,128px);line-height:.84;letter-spacing:-.06em;font-weight:400;margin-bottom:24px}
+    .grad{background:linear-gradient(90deg,#fff,var(--rose2),var(--gold),#fff);background-size:260% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:grad 5s linear infinite;text-shadow:0 0 42px rgba(255,79,163,.18)}
+    @keyframes grad{to{background-position:260% center}}
+    .hero p{max-width:650px;color:var(--muted);font-size:18px;line-height:1.85;margin-bottom:28px}
+    .hero-stats{display:flex;flex-wrap:wrap;gap:13px;margin:24px 0 32px}
+    .pill{padding:12px 15px;border-radius:999px;background:rgba(255,255,255,.065);border:1px solid rgba(255,245,236,.14);color:#fff;font-weight:700;font-size:13px;box-shadow:0 12px 36px rgba(0,0,0,.22)}
+    .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+    .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 21px;border-radius:999px;font-weight:900;letter-spacing:.01em;overflow:hidden;border:1px solid rgba(255,245,236,.16);transition:.34s ease;isolation:isolate}
+    .btn::before{content:"";position:absolute;inset:-2px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.34),transparent);transform:translateX(-120%);transition:.6s;z-index:-1}
+    .btn:hover::before{transform:translateX(120%)}
+    .btn-primary{background:linear-gradient(135deg,var(--rose),#ff86c1);box-shadow:0 0 44px rgba(255,79,163,.36),0 20px 54px rgba(255,79,163,.18)}
+    .btn-dark{background:rgba(255,255,255,.07);backdrop-filter:blur(18px)}
+    .btn-gold{background:linear-gradient(135deg,#e8c27c,#b88743);color:#1b0b12;box-shadow:0 0 38px rgba(232,194,124,.25)}
+    .btn:hover{transform:translateY(-4px) scale(1.015)}
+
+    .hero-visual{position:relative;min-height:620px;perspective:900px}
+    .orb-ring{position:absolute;inset:7% 4% 7% 8%;border-radius:42px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.035));border:1px solid rgba(255,245,236,.16);box-shadow:var(--shadow);overflow:hidden;transform:rotateY(-8deg) rotateX(4deg)}
+    .orb-ring::before{content:"";position:absolute;inset:-30%;background:conic-gradient(from 120deg,transparent,rgba(255,79,163,.42),transparent,rgba(232,194,124,.32),transparent);animation:spin 13s linear infinite;filter:blur(5px)}
+    .orb-ring::after{content:"";position:absolute;inset:3px;border-radius:39px;background:
+      linear-gradient(180deg,rgba(16,7,11,.08),rgba(16,7,11,.72)),
+      radial-gradient(circle at 50% 20%,rgba(255,152,201,.34),transparent 24%),
+      url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1000&q=80') center/cover;
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .floating-card{position:absolute;z-index:2;background:rgba(15,5,9,.60);border:1px solid rgba(255,245,236,.18);backdrop-filter:blur(22px);border-radius:24px;padding:18px;box-shadow:0 28px 70px rgba(0,0,0,.42);animation:floaty 5s ease-in-out infinite alternate}
+    @keyframes floaty{to{transform:translateY(-16px)}}
+    .fc1{left:0;top:84px;width:220px}.fc2{right:0;bottom:88px;width:235px;animation-delay:1s}.fc3{left:52px;bottom:28px;width:180px;animation-delay:.45s}
+    .fc-title{font-family:Playfair Display,serif;font-size:24px;color:#fff;margin-bottom:7px}.fc-text{color:var(--muted);font-size:13px;line-height:1.55}
+
+    section{padding:105px 0;position:relative}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}
+    .section-kicker{color:var(--rose2);font-size:12px;font-weight:900;letter-spacing:.20em;text-transform:uppercase;margin-bottom:12px}
+    h2{font-family:Italiana,Playfair Display,serif;font-size:clamp(42px,5.8vw,82px);font-weight:400;letter-spacing:-.045em;line-height:.95}
+    .section-head p{max-width:440px;color:var(--muted);line-height:1.8}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,var(--rose),var(--gold),transparent);opacity:.5;margin:0 auto;width:min(900px,86%)}
+
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .trust-card,.service-card,.review-card,.faq-item,.contact-card,.gallery-item{
+      background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.035));
+      border:1px solid rgba(255,245,236,.14);border-radius:var(--radius);box-shadow:0 22px 70px rgba(0,0,0,.28);backdrop-filter:blur(18px);
+      transition:.35s ease;position:relative;overflow:hidden;
+    }
+    .trust-card::before,.service-card::before,.review-card::before,.contact-card::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,rgba(255,79,163,.13),transparent);transform:translateX(-120%);transition:.65s}
+    .trust-card:hover::before,.service-card:hover::before,.review-card:hover::before,.contact-card:hover::before{transform:translateX(120%)}
+    .trust-card{padding:24px}.trust-card:hover,.service-card:hover,.review-card:hover,.gallery-item:hover{transform:translateY(-8px);border-color:rgba(255,152,201,.36);box-shadow:0 30px 90px rgba(255,79,163,.14)}
+    .num{font-family:Italiana,serif;font-size:54px;color:#fff;line-height:1}.label{color:var(--muted);font-size:14px;line-height:1.65;margin-top:6px}
+
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{padding:28px;min-height:260px}
+    .icon{width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,rgba(255,79,163,.26),rgba(232,194,124,.18));display:grid;place-items:center;margin-bottom:26px;box-shadow:0 0 32px rgba(255,79,163,.20)}
+    .icon svg{width:27px;height:27px;stroke:var(--rose2);stroke-width:1.7;fill:none}
+    .service-card h3{font-family:Playfair Display,serif;font-size:26px;margin-bottom:12px}.service-card p{color:var(--muted);line-height:1.75;font-size:14px}.service-card ul{margin-top:18px;display:grid;gap:8px;color:rgba(255,245,236,.82);font-size:13px;list-style:none}.service-card li::before{content:"✦";color:var(--gold);margin-right:8px}
+
+    .before-after{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .ba-card{min-height:420px;border-radius:34px;overflow:hidden;border:1px solid rgba(255,245,236,.14);position:relative;box-shadow:var(--shadow);background:center/cover}
+    .ba-card:nth-child(1){background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.68)),url('https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=80')}
+    .ba-card:nth-child(2){background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.68)),url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1000&q=80')}
+    .ba-badge{position:absolute;top:22px;left:22px;padding:10px 15px;border-radius:999px;background:rgba(10,4,7,.62);border:1px solid rgba(255,245,236,.18);backdrop-filter:blur(16px);font-weight:800;color:var(--rose2)}
+    .ba-content{position:absolute;left:26px;right:26px;bottom:26px}.ba-content h3{font-family:Playfair Display,serif;font-size:34px;margin-bottom:8px}.ba-content p{color:var(--muted);line-height:1.65}
+
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .gallery-item{aspect-ratio:1/1.12;border-radius:32px;background:#1a0b11;position:relative;overflow:hidden}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;opacity:.98;transition:.55s ease}
+    .gallery-item:hover img{transform:scale(1.08)}
+    .gallery-item::after{content:"Nisa Bayan Kuaför";position:absolute;left:16px;bottom:16px;right:16px;padding:12px 14px;border-radius:18px;background:rgba(8,3,5,.55);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+    .gallery-note{margin-top:22px;color:var(--muted);line-height:1.8;background:rgba(255,255,255,.055);border:1px solid rgba(255,245,236,.13);border-radius:24px;padding:18px 20px}
+
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .review-card{padding:28px}.stars{color:var(--gold);letter-spacing:2px;margin-bottom:16px}.review-card p{color:var(--muted);line-height:1.8;margin-bottom:22px}.person{display:flex;align-items:center;gap:12px}.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--gold));display:grid;place-items:center;color:#17080d;font-weight:900}.person strong{display:block}.person span{color:rgba(255,245,236,.58);font-size:13px}
+
+    .cta{padding:80px 0}.cta-box{border-radius:42px;overflow:hidden;position:relative;padding:58px;background:
+      linear-gradient(135deg,rgba(255,79,163,.26),rgba(232,194,124,.13)),
+      radial-gradient(circle at 70% 30%,rgba(255,255,255,.16),transparent 28%),rgba(255,255,255,.06);border:1px solid rgba(255,245,236,.18);box-shadow:var(--shadow)}
+    .cta-box::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 90deg,transparent,rgba(255,255,255,.20),transparent,rgba(255,79,163,.28),transparent);animation:spin 16s linear infinite;opacity:.35}.cta-content{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.cta h2{max-width:720px}.cta p{color:var(--muted);line-height:1.8;margin-top:16px;max-width:650px}
+
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.faq-item{padding:24px}.faq-item h3{font-size:17px;margin-bottom:10px}.faq-item p{color:var(--muted);line-height:1.75;font-size:14px}
+
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}.contact-card{padding:30px}.contact-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,245,236,.10)}.contact-row:last-child{border-bottom:0}.contact-row b{display:block;margin-bottom:5px}.contact-row span{color:var(--muted);line-height:1.55}.map{min-height:420px;border-radius:32px;overflow:hidden;border:1px solid rgba(255,245,236,.14);box-shadow:var(--shadow);background:#1b0b12}.map iframe{width:100%;height:100%;border:0;filter:saturate(.92) contrast(1.05)}
+
+    footer{padding:34px 0 110px;color:rgba(255,245,236,.58);border-top:1px solid rgba(255,245,236,.10)}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.powered{color:rgba(255,245,236,.78)}
+
+    .float-actions{position:fixed;right:18px;bottom:18px;z-index:60;display:grid;gap:11px}.float-btn{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:rgba(17,6,11,.70);border:1px solid rgba(255,245,236,.18);backdrop-filter:blur(18px);box-shadow:0 18px 52px rgba(0,0,0,.38);transition:.3s}.float-btn:hover{transform:translateY(-5px);box-shadow:0 0 42px rgba(255,79,163,.34)}.float-btn svg{width:25px;height:25px;stroke:#fff;fill:none;stroke-width:1.8}.float-btn.wp{background:linear-gradient(135deg,#12c56d,#087d45)}.float-btn.call{background:linear-gradient(135deg,var(--rose),#ff7eb9)}
+
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .75s ease}.reveal.show{opacity:1;transform:none}
+
+    @media (max-width:980px){
+      .links{display:none}.hero-grid,.contact-grid,.cta-content{grid-template-columns:1fr}.hero{padding-top:132px}.hero-visual{min-height:510px;order:-1}.hero::before{inset:95px 10px 20px}.trust-grid,.services-grid,.reviews{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}.before-after,.faq-grid{grid-template-columns:1fr}.cta-box{padding:36px}.section-head{display:block}.section-head p{margin-top:16px}
+    }
+    @media (max-width:640px){
+      .container{width:min(100% - 26px,1180px)}.nav{top:10px;width:calc(100% - 18px)}.brand span{font-size:11px}.nav-cta{padding:10px 12px;font-size:12px}.hero{padding:118px 0 64px}.hero-visual{min-height:440px}.orb-ring{inset:6% 0 9% 0;transform:none}.fc1{left:5px;top:30px;width:168px}.fc2{right:5px;bottom:64px;width:170px}.fc3{display:none}h1{font-size:62px;letter-spacing:-.055em}.hero p{font-size:16px}.trust-grid,.services-grid,.reviews,.gallery-grid{grid-template-columns:1fr}.ba-card{min-height:340px}.cta h2,h2{font-size:46px}.float-actions{right:12px;bottom:12px}.float-btn{width:54px;height:54px;border-radius:18px}.section-head{margin-bottom:28px}section{padding:74px 0}.actions .btn{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="sparkles" id="sparkles"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home"><span class="brand-mark">N</span><span>Nisa Bayan Kuaför</span></a>
+      <div class="links">
+        <a href="#services">Hizmetler</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#reviews">Yorumlar</a>
+        <a href="#contact">İletişim</a>
+      </div>
+      <a class="nav-cta" href="https://wa.me/905317047975?text=Merhaba%20Nisa%20Bayan%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank">Randevu Al</a>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">Eyüpsultan Düğmeciler premium kadın kuaförü</div>
+        <h1><span class="grad">Nisa</span><br/>Bayan Kuaför</h1>
+        <p>Saç kesimi boyama ombre sombre fön bakım ve özel gün hazırlığında daha zarif daha temiz daha premium bir görünüm için profesyonel kadın kuaförü deneyimi</p>
+        <div class="hero-stats">
+          <div class="pill">4 7 Google puanı</div>
+          <div class="pill">148 yorum</div>
+          <div class="pill">Eyüpsultan İstanbul</div>
+          <div class="pill">Salı kapalı</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary magnetic" href="https://wa.me/905317047975?text=Merhaba%20randevu%20almak%20istiyorum" target="_blank">WhatsApp Randevu</a>
+          <a class="btn btn-gold magnetic" href="tel:+905317047975">Hemen Ara</a>
+          <a class="btn btn-dark magnetic" href="https://www.instagram.com/nisa_bayan_kuafor/" target="_blank">Instagram</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orb-ring parallax" data-speed="-18"></div>
+        <div class="floating-card fc1 parallax" data-speed="12">
+          <div class="fc-title">Saçta zarafet</div>
+          <div class="fc-text">Renk geçişi bakım kesim ve parlak bitişlerle güçlü salon etkisi</div>
+        </div>
+        <div class="floating-card fc2 parallax" data-speed="-10">
+          <div class="fc-title">Randevu kolaylığı</div>
+          <div class="fc-text">Tek dokunuşla WhatsApp üzerinden hızlı iletişim</div>
+        </div>
+        <div class="floating-card fc3 parallax" data-speed="8">
+          <div class="fc-title">4 7</div>
+          <div class="fc-text">148 yorumla güçlü güven sinyali</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"></div>
+
+  <section class="trust">
+    <div class="container">
+      <div class="trust-grid reveal">
+        <div class="trust-card"><div class="num">4 7</div><div class="label">müşteri memnuniyetini öne çıkaran Google puanı</div></div>
+        <div class="trust-card"><div class="num">148</div><div class="label">işletme görünürlüğünü güçlendiren yorum sayısı</div></div>
+        <div class="trust-card"><div class="num">6</div><div class="label">gün hizmet veren düzenli çalışma sistemi</div></div>
+        <div class="trust-card"><div class="num">1</div><div class="label">WhatsApp ile hızlı randevu ve direkt iletişim</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">imza hizmetler</div>
+          <h2>saçın havasını değiştiren premium dokunuşlar</h2>
+        </div>
+        <p>Her hizmet müşterinin saç yapısına yüz formuna ve istediği görünüme göre planlanır temiz işçilik parlak bitiş ve hızlı iletişim ön plandadır</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20c5-2 7-5 8-10 1 5 3 8 8 10"/><path d="M12 4v6"/></svg></div>
+          <h3>Kesim & Stil</h3>
+          <p>Yüz formuna uygun modern kadın saç kesimi katlı kesim uç temizliği ve günlük kullanıma uygun şekillendirme</p>
+          <ul><li>modern kesim</li><li>katlı kesim</li><li>fön ve şekillendirme</li></ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2s7 7 7 13a7 7 0 0 1-14 0c0-6 7-13 7-13z"/></svg></div>
+          <h3>Boya & Renk</h3>
+          <p>Saç tonuna uygun boya dip boya renk yenileme ve daha canlı daha parlak görünüm sağlayan renk hizmetleri</p>
+          <ul><li>dip boya</li><li>tam boya</li><li>renk canlandırma</li></ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 12c4-7 14-7 18 0-4 7-14 7-18 0z"/><path d="M12 9v6"/><path d="M9 12h6"/></svg></div>
+          <h3>Ombre & Sombre</h3>
+          <p>Yumuşak geçişli doğal ışıltılarla saça derinlik veren premium ombre sombre ve balyaj uygulamaları</p>
+          <ul><li>ombre</li><li>sombre</li><li>balyaj</li></ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 19c4-8 10-8 14 0"/><path d="M8 9c2-4 6-4 8 0"/><path d="M12 4v3"/></svg></div>
+          <h3>Bakım & Onarım</h3>
+          <p>Yıpranmış saçlara parlaklık yumuşaklık ve daha sağlıklı görünüm kazandıran bakım uygulamaları</p>
+          <ul><li>keratin bakım</li><li>nem bakımı</li><li>saç botoksu</li></ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 20c0-6 3-10 6-16 3 6 6 10 6 16"/><path d="M8 14h8"/></svg></div>
+          <h3>Gelin Saçı</h3>
+          <p>Özel günlerde fotoğrafta güçlü duran zarif topuz dalga ve profesyonel saç hazırlığı</p>
+          <ul><li>topuz</li><li>dalga</li><li>özel gün saçı</li></ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 16c5 4 11 4 16 0"/><path d="M7 10c3 2 7 2 10 0"/><path d="M10 5h4"/></svg></div>
+          <h3>Fön & Günlük Bakım</h3>
+          <p>Günlük şıklık hızlı hazırlanma ve temiz bitiş isteyenler için profesyonel fön maşa ve düzleştirme</p>
+          <ul><li>fön</li><li>maşa</li><li>düzleştirme</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">dönüşüm hissi</div>
+          <h2>rengi bakımı ve formu tek çizgide toplar</h2>
+        </div>
+        <p>Premium kuaför hissi sadece görüntü değildir doğru analiz temiz uygulama ve salondan çıkınca hissedilen özgüvendir</p>
+      </div>
+      <div class="before-after reveal">
+        <div class="ba-card"><div class="ba-badge">renk analizi</div><div class="ba-content"><h3>doğal geçişler</h3><p>Saçı sert göstermeyen yumuşak ton geçişleriyle daha rafine görünüm</p></div></div>
+        <div class="ba-card"><div class="ba-badge">bakım etkisi</div><div class="ba-content"><h3>parlak bitiş</h3><p>Bakım sonrası daha canlı daha sağlıklı ve daha düzenli saç görünümü</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">galeri</div>
+          <h2>6 fotoğrafını direkt yanına koy çalışsın</h2>
+        </div>
+        <p>HTML dosyasının yanına 1.jpeg 2.jpeg 3.jpeg 4.jpeg 5.jpeg 6.jpeg olarak fotoğrafları atman yeterli jpg ve webp denemesi de otomatik var</p>
+      </div>
+      <div class="gallery-grid reveal" id="galleryGrid"></div>
+      <div class="gallery-note reveal">Fotoğraf isimleri şu şekilde olabilir 1.jpeg 2.jpeg 3.jpeg 4.jpeg 5.jpeg 6.jpeg veya 1.jpg 2.jpg 3.jpg 4.jpg 5.jpg 6.jpg veya 1.webp 2.webp 3.webp 4.webp 5.webp 6.webp Dosyanın yanında olmayan fotoğraf otomatik gizlenir</div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">güven alanı</div>
+          <h2>yorum gücü randevuya dönüşür</h2>
+        </div>
+        <p>4 7 puan ve 148 yorum müşteriye ilk bakışta güven verir site de bunu premium şekilde öne çıkarır</p>
+      </div>
+      <div class="reviews">
+        <div class="review-card reveal"><div class="stars">★★★★★</div><p>Saç işleminde temiz işçilik ve ilgiyi hissettiren bir salon deneyimi</p><div class="person"><div class="avatar">N</div><div><strong>Google yorumu</strong><span>müşteri deneyimi</span></div></div></div>
+        <div class="review-card reveal"><div class="stars">★★★★★</div><p>Randevu almak kolay işlem süreci net ve sonuç günlük kullanıma uygun</p><div class="person"><div class="avatar">K</div><div><strong>Kuaför deneyimi</strong><span>hızlı iletişim</span></div></div></div>
+        <div class="review-card reveal"><div class="stars">★★★★★</div><p>Renk bakım ve fön hizmetlerinde premium görünüm isteyenler için güçlü tercih</p><div class="person"><div class="avatar">E</div><div><strong>Eyüpsultan</strong><span>yerel güven</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div class="cta-content">
+          <div>
+            <h2>saçın için bugün net bir randevu al</h2>
+            <p>WhatsApp üzerinden yaz hangi işlem istediğini belirt Nisa Bayan Kuaför sana en uygun zamanı hızlıca dönsün</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary magnetic" href="https://wa.me/905317047975?text=Merhaba%20Nisa%20Bayan%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank">WhatsApp Aç</a>
+            <a class="btn btn-dark magnetic" href="tel:+905317047975">Ara</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">sık sorulanlar</div>
+          <h2>randevu öncesi kısa cevaplar</h2>
+        </div>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal"><h3>Randevu nasıl alınır</h3><p>WhatsApp butonuna basarak istediğin işlem ve uygun gün bilgisini yazabilirsin</p></div>
+        <div class="faq-item reveal"><h3>Salı günü açık mı</h3><p>Salı günü kapalı diğer günlerde çalışma saatlerine göre hizmet verilir</p></div>
+        <div class="faq-item reveal"><h3>Ombre ve boya yapılır mı</h3><p>Evet boya dip boya ombre sombre balyaj ve renk yenileme hizmetleri sunulur</p></div>
+        <div class="faq-item reveal"><h3>Konum nerede</h3><p>Eyüpsultan Düğmeciler Damla Sitesi Düğmeciler Caddesi üzerindedir</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">iletişim</div>
+          <h2>tek dokunuşla ulaş</h2>
+        </div>
+        <p>Konum telefon Instagram ve çalışma saatleri tek yerde müşterinin karar vermesini kolaylaştırır</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="contact-row"><div class="icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><b>Telefon</b><span>0531 704 79 75</span></div></div>
+          <div class="contact-row"><div class="icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Adres</b><span>Damla Sitesi Düğmeciler Düğmeciler Cd D 21 7B 34055 Eyüpsultan İstanbul</span></div></div>
+          <div class="contact-row"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></div><div><b>Instagram</b><span>@nisa_bayan_kuafor</span></div></div>
+          <div class="contact-row"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Çalışma Saatleri</b><span>Cuma 09 00 20 00<br/>Cumartesi 09 00 20 00<br/>Pazar 09 00 20 00<br/>Pazartesi 09 00 20 30<br/>Salı kapalı<br/>Çarşamba 09 00 20 00<br/>Perşembe 09 00 20 00</span></div></div>
+          <div class="actions" style="margin-top:24px">
+            <a class="btn btn-primary" href="https://wa.me/905317047975?text=Merhaba%20randevu%20almak%20istiyorum" target="_blank">WhatsApp</a>
+            <a class="btn btn-dark" href="https://www.instagram.com/nisa_bayan_kuafor/" target="_blank">Instagram</a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Damla%20sitesi%20D%C3%BC%C4%9Fmeciler%20D%C3%BC%C4%9Fmeciler%20Cd%20D%3A21%2F7B%2034055%20Ey%C3%BCpsultan%20%C4%B0stanbul&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Nisa Bayan Kuaför tüm hakları saklıdır</div>
+      <div class="powered">powered by Penumbra Digital Studio</div>
+    </div>
+  </footer>
+
+  <div class="float-actions">
+    <a class="float-btn wp" href="https://wa.me/905317047975?text=Merhaba%20Nisa%20Bayan%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8z"/><path d="M8.4 8.5c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2.1.4-.1.6l-.4.5c-.1.2-.2.3-.1.5.3.6.8 1.3 1.4 1.8.7.6 1.4.9 2 .1.2.1.4 0 .5-.1l.7-.8c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.3.4.5 0 .7-.5 1.5-1.1 1.8-.6.3-1.6.4-3.1-.2-2.6-1-4.3-3.1-4.8-3.8-.5-.7-1.2-1.7-1.2-2.6 0-.9.4-1.4.6-1.6z"/></svg></a>
+    <a class="float-btn call" href="tel:+905317047975" aria-label="Ara"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  </div>
+
+  <script>
+    const sparkles = document.getElementById('sparkles');
+    for(let i=0;i<78;i++){
+      const s=document.createElement('span');
+      s.style.left=Math.random()*100+'%';
+      s.style.animationDuration=(7+Math.random()*10)+'s';
+      s.style.animationDelay=(-Math.random()*12)+'s';
+      s.style.opacity=.22+Math.random()*.58;
+      s.style.transform='scale('+(0.55+Math.random()*1.35)+')';
+      sparkles.appendChild(s);
+    }
+
+    let lastY=window.scrollY;
+    const nav=document.getElementById('nav');
+    window.addEventListener('scroll',()=>{
+      const y=window.scrollY;
+      if(y>130 && y>lastY) nav.classList.add('hide');
+      else nav.classList.remove('hide');
+      lastY=y;
+    },{passive:true});
+
+    const io=new IntersectionObserver(entries=>{
+      entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); });
+    },{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    if(!matchMedia('(max-width: 760px)').matches){
+      window.addEventListener('mousemove',e=>{
+        const x=(e.clientX/window.innerWidth-.5);
+        const y=(e.clientY/window.innerHeight-.5);
+        document.querySelectorAll('.parallax').forEach(el=>{
+          const speed=Number(el.dataset.speed||8);
+          el.style.transform += '';
+          el.animate([{translate:`${x*speed}px ${y*speed}px`}],{duration:700,fill:'forwards',easing:'cubic-bezier(.2,.8,.2,1)'});
+        });
+      });
+    }
+
+    document.querySelectorAll('.magnetic').forEach(btn=>{
+      btn.addEventListener('mousemove',e=>{
+        const r=btn.getBoundingClientRect();
+        const x=e.clientX-r.left-r.width/2;
+        const y=e.clientY-r.top-r.height/2;
+        btn.style.transform=`translate(${x*.10}px,${y*.14}px) translateY(-3px)`;
+      });
+      btn.addEventListener('mouseleave',()=>btn.style.transform='');
+    });
+
+    const grid=document.getElementById('galleryGrid');
+    const exts=['jpeg','jpg','webp','png'];
+    function addGallery(i,src){
+      const item=document.createElement('div');
+      item.className='gallery-item';
+      const img=document.createElement('img');
+      img.loading='lazy'; img.alt='Nisa Bayan Kuaför galeri '+i; img.src=src;
+      item.appendChild(img); grid.appendChild(item);
+    }
+    function testImage(src){
+      return new Promise(resolve=>{
+        const img=new Image();
+        img.onload=()=>resolve(src);
+        img.onerror=()=>resolve(null);
+        img.src=src+'?v=' + Date.now();
+      });
+    }
+    async function loadGallery(){
+      for(let i=1;i<=6;i++){
+        let found=null;
+        for(const ext of exts){
+          found=await testImage(`${i}.${ext}`);
+          if(found) break;
+        }
+        if(found) addGallery(i,found.split('?')[0]);
+      }
+      if(!grid.children.length){
+        const fallback=[
+          'https://images.unsplash.com/photo-1560869713-da86a9ec0029?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1522336284037-91f7da073525?auto=format&fit=crop&w=900&q=80'
+        ];
+        fallback.forEach((src,i)=>addGallery(i+1,src));
+      }
+    }
+    loadGallery();
+  </script>
+</body>
+</html>
